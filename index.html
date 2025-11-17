@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEGURIDAD INDUSTRIAL DESTILERIA CERRO AZUL</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4; /* fondo para el resto de la página */
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: url('img/tanques.png') no-repeat center center/cover; /* fondo solo en el header */
+      color: white;
+      position: relative;
+    }
+
+    /* Overlay oscuro para que el texto se lea bien */
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 0;
+    }
+
+    header .logos {
+      display: flex;
+      justify-content: center;
+      gap: 20px; /* espacio entre logos */
+      position: relative;
+      z-index: 1;
+      margin-bottom: 20px;
+    }
+
+    header .logos img {
+      max-width: 120px;
+      height: auto;
+    }
+
+    header h1 {
+      position: relative;
+      z-index: 1;
+      font-size: 2rem;
+      margin: 0;
+    }
+
+    .tarjetas {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .tarjeta {
+      background: orange; /* color naranja */
+      padding: 20px;
+      text-align: center;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      text-decoration: none;
+      color: white; /* texto blanco para contraste */
+      font-weight: bold;
+      border-top: 5px solid black; /* borde superior */
+    }
+
+    .tarjeta:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+    }
+
+    .contenedor-video {
+      text-align: center; /* Centra el contenido */
+      margin: 20px auto;
+      max-width: 840px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+    }
+
+    .contenedor-video video {
+      width: 100%;   /* ocupa todo el ancho disponible */
+      height: auto;  /* ajusta la altura proporcionalmente */
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Logos en línea -->
+    <div class="logos">
+      <img src="img/logo.png" alt="Logo Destilería Cerro Azul">
+      <img src="img/logo2.png" alt="Logo Destilería Cerro Azul">
+      <img src="img/logo3.png" alt="Logo Destilería Cerro Azul">
+    </div>
+    
+    <h1>SEGURIDAD INDUSTRIAL DESTILERIA CERRO AZUL</h1>
+  </header>
+
+  <main class="tarjetas">
+    <a href="protocolo de ingreso.html" class="tarjeta">Protocolo de Ingreso</a>
+    <a href="codigodevesti.html" class="tarjeta">Código de Vestimenta y Restricciones</a>
+    <a href="Prevencion de incendios.html" class="tarjeta">Prevención de Incendios</a>
+    <a href="primerosauxi.html" class="tarjeta">Primeros Auxilios</a>
+    <a href="Evacuacion.html" class="tarjeta">Evacuación</a>
+  </main>
+
+  <div class="contenedor-video">
+    <video controls>
+      <source src="video1.mp4" type="video/mp4">
+      Tu navegador no soporta la reproducción de video.
+    </video>
+  </div>
+
+</body>
+</html>
